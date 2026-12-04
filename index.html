@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0d1523" />
+    <meta
+      name="description"
+      content="Thomas Heinemann — Senior Cloud Platform Engineer, AWS, DevOps, and infrastructure portfolio."
+    />
+    <title>Thomas Heinemann — Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+<a class="wordmark" href="#home" aria-label="Thomas Heinemann – Home">/thomas.heinemann</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-menu"
+          aria-label="Open menu"
+        >
+          <span></span><span></span>
+        </button>
+        <nav class="site-menu" id="site-menu" aria-label="Main navigation" hidden>
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero page-width" id="home" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <div class="hero-copy">
+            <p class="terminal-label"><span class="prompt">$</span> whoami</p>
+            <h1 id="hero-title">Thomas Heinemann</h1>
+            <p class="hero-role">Senior Cloud Platform Engineer — AWS, DevOps &amp; Infrastructure</p>
+            <p class="hero-intro">
+              Experienced AWS Cloud and DevOps engineer with over 15 years in IT,
+              focused on scalable infrastructure, automation, and containerization.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#experience">
+                View experience <span aria-hidden="true">↘</span>
+              </a>
+              <a class="button button-quiet" href="#contact">
+                Get in touch <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="code-card" aria-label="Profile in Terraform style">
+            <div class="code-card-header">
+              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span>whoami.tf</span>
+              <span class="code-language">HCL</span>
+            </div>
+            <pre><code><span class="code-comment"># whoami, as infrastructure</span>
+<span class="code-keyword">resource</span> <span class="code-string">"engineer"</span> <span class="code-string">"thomas_heinemann"</span> <span class="code-brace">{</span>
+  <span class="code-attribute">role</span>       = <span class="code-string">"Senior Cloud Platform Engineer"</span>
+  <span class="code-attribute">location</span>   = <span class="code-string">"Leverkusen, Germany"</span>
+  <span class="code-attribute">experience</span> = <span class="code-number">15</span> <span class="code-comment"># years</span>
+
+  <span class="code-attribute">focus</span> = <span class="code-brace">[</span>
+    <span class="code-string">"AWS"</span>, <span class="code-string">"Kubernetes"</span>, <span class="code-string">"Infrastructure as Code"</span>,
+    <span class="code-string">"CI/CD"</span>,
+  <span class="code-brace">]</span>
+
+  <span class="code-keyword">lifecycle</span> <span class="code-brace">{</span>
+    <span class="code-attribute">always_learning</span> = <span class="code-bool">true</span>
+  <span class="code-brace">}</span>
+<span class="code-brace">}</span></code></pre>
+          </aside>
+
+          <div class="stats" aria-label="Profile summary">
+            <div class="stat"><strong>15+</strong><span>Years of IT experience</span></div>
+            <div class="stat"><strong>AWS</strong><span>Cloud platforms</span></div>
+            <div class="stat"><strong>IaC</strong><span>Infrastructure automation</span></div>
+            <div class="stat"><strong>CI/CD</strong><span>Delivery pipelines</span></div>
+            <div class="stat"><strong>Container</strong><span>Kubernetes, Docker, ECS</span></div>
+          </div>
+        </div>
+        <span class="hero-coordinate" aria-hidden="true">52°31′ N &nbsp; 13°24′ E</span>
+      </section>
+
+      <section class="content-section page-width" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">01 <span>—</span></p>
+          <h2 id="about-title">About me</h2>
+          <p class="section-lead">A brief look at my background and working style.</p>
+        </div>
+        <div class="about-layout">
+          <div class="about-copy">
+            <p>
+              Experienced AWS Cloud and DevOps engineer with over 15 years of IT experience,
+              with a strong focus on cloud infrastructure, automation, and containerization.
+            </p>
+            <p>
+              Proven track record in designing, deploying, and managing scalable AWS environments.
+              My work centers on Infrastructure as Code and robust CI/CD pipelines that support
+              seamless operations and high availability.
+            </p>
+            <p>
+              I am passionate about building resilient platforms, improving delivery processes,
+              and turning infrastructure requirements into maintainable solutions.
+            </p>
+          </div>
+          <dl class="profile-facts">
+            <div><dt>Location</dt><dd>Leverkusen, Germany</dd></div>
+            <div><dt>Focus areas</dt><dd>AWS, Kubernetes, IaC, CI/CD</dd></div>
+            <div><dt>Current</dt><dd>Senior Cloud Platform Engineer</dd></div>
+            <div><dt>Languages</dt><dd>German, English</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="content-section page-width" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <p class="eyebrow">02 <span>—</span></p>
+          <h2 id="experience-title">Experience</h2>
+          <p class="section-lead">Roles, responsibilities, and results.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <p class="timeline-date">Sep 2026 — Sep 2026</p>
+            <div class="timeline-body">
+              <h3>Senior Cloud Platform Engineer</h3>
+              <p class="company">DEMV Systems GmbH</p>
+              <ul>
+                <li>Working on cloud platforms and infrastructure solutions.</li>
+                <li>Managed and maintained our selfhosted Kubernetes Cluster.</li>
+                <li>Helped developers running their applications in K8s.</li>
+              </ul>
+              <div class="tag-list"><span>AWS</span><span>Cloud Platform</span><span>Infrastructure</span></div>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">May 2022 — Aug 2026</p>
+            <div class="timeline-body">
+              <h3>AWS Engineer</h3>
+              <p class="company">SilverTours GmbH <span>·</span> Köln, Germany</p>
+              <ul>
+                <li>Built and operated AWS cloud infrastructure for travel platforms.</li>
+                <li>Worked indepth in our multi-account AWS environment.</li>
+                <li>Used Gitlab CI/CD pipelines and Terraform/Terragrount for automation.</li>
+              </ul>
+              <div class="tag-list"><span>AWS</span><span>Cloud Infrastructure</span><span>Terraform</span></div>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">Dec 2020 — May 2022</p>
+            <div class="timeline-body">
+              <h3>Professional Platform Engineer</h3>
+              <p class="company">FLOWFACT <span>·</span> Köln, Germany</p>
+              <div class="tag-list"><span>Platform Engineering</span><span>DevOps</span></div>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">Sep 2020 — Dec 2020</p>
+            <div class="timeline-body">
+              <h3>DevOps Engineer Automation (Insolvent)</h3>
+              <p class="company">lizengo GmbH &amp; Co. KG <span>·</span> Köln, Germany</p>
+              <div class="tag-list"><span>Automation</span><span>DevOps</span></div>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">Jun 2018 — Sep 2020</p>
+            <div class="timeline-body">
+              <h3>Cloud Engineer</h3>
+              <p class="company">RIS Consulting GmbH <span>·</span> Köln, Germany</p>
+              <ul>
+                <li>Created custom AWS infrastructure solutions for customers.</li>
+                <li>Deployed and maintained infrastructure.</li>
+                <li>Improved current systems and concepts.</li>
+              </ul>
+              <div class="tag-list"><span>AWS</span><span>Infrastructure</span><span>Consulting</span></div>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">May 2013 — Apr 2018</p>
+            <div class="timeline-body">
+              <h3>IT Support Expert</h3>
+              <p class="company">PlusServer <span>·</span> Köln, Germany</p>
+              <div class="tag-list"><span>IT Operations</span><span>Support</span></div>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">Jan 2008 — Jan 2012</p>
+            <div class="timeline-body">
+              <h3>System Integrator</h3>
+              <p class="company">UniCom EDV Service &amp; Entwicklung GmbH</p>
+              <div class="tag-list"><span>Systems</span><span>Integration</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section page-width" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="eyebrow">03 <span>—</span></p>
+          <h2 id="skills-title">Skills</h2>
+          <p class="section-lead">Topics and tools I work with.</p>
+        </div>
+        <div class="card-grid skills-grid">
+          <article class="surface-card skill-card"><span class="card-index">01</span><h3>AWS Cloud</h3><p>Scalable AWS environments, ECS, networking, infrastructure, and operations.</p></article>
+          <article class="surface-card skill-card"><span class="card-index">02</span><h3>Infrastructure as Code</h3><p>Terraform and repeatable, maintainable infrastructure provisioning.</p></article>
+          <article class="surface-card skill-card"><span class="card-index">03</span><h3>Containers &amp; Platforms</h3><p>Kubernetes, Docker, Amazon ECS, and containerized application platforms.</p></article>
+          <article class="surface-card skill-card"><span class="card-index">04</span><h3>CI/CD</h3><p>Robust delivery pipelines and automated deployment workflows.</p></article>
+          <article class="surface-card skill-card"><span class="card-index">05</span><h3>Observability</h3><p>ELK stack and logging solutions for operational visibility.</p></article>
+          <article class="surface-card skill-card"><span class="card-index">06</span><h3>Cloud Reliability</h3><p>High availability, system improvements, and resilient operations.</p></article>
+        </div>
+      </section>
+
+      <section class="content-section page-width" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">04 <span>—</span></p>
+          <h2 id="projects-title">Projects / Certificates</h2>
+          <p class="section-lead">Selected work that I have contributed to and earned certifications.</p>
+        </div>
+        <div class="card-grid projects-grid">
+          <article class="surface-card project-card">
+            <div class="project-topline"><span class="project-number">01 / Project</span><span class="project-mark" aria-hidden="true">↗</span></div>
+            <h3>AWS ELK Stack</h3>
+            <p>Built an ELK stack in a Docker container environment on AWS ECS. Terraform provisions the ECS cluster and the associated tasks and services.</p>
+            <div class="tag-list"><span>AWS ECS</span><span>Terraform</span><span>Docker</span></div>
+          </article>
+          <article class="surface-card project-card">
+            <div class="project-topline"><span class="project-number">02 / Certification</span><span class="project-mark" aria-hidden="true">↗</span></div>
+            <h3>AWS &amp; HashiCorp</h3>
+            <p>Certified AWS cloud architecture, AWS systems operations, AWS cloud fundamentals, and HashiCorp Terraform.</p>
+            <div class="tag-list"><span>AWS</span><span>Terraform</span></div>
+          </article>
+          <article class="surface-card project-card">
+            <div class="project-topline"><span class="project-number">03 / Focus</span><span class="project-mark" aria-hidden="true">↗</span></div>
+            <h3>Cloud Platform Engineering</h3>
+            <p>Designing and operating scalable AWS infrastructure with Infrastructure as Code and reliable CI/CD pipelines.</p>
+            <div class="tag-list"><span>Cloud</span><span>DevOps</span><span>Automation</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section contact-section page-width" id="contact" aria-labelledby="contact-title">
+        <div class="section-heading">
+          <p class="eyebrow">05 <span>—</span></p>
+          <h2 id="contact-title">Contact</h2>
+          <p class="section-lead">Interested in discussing a suitable role or an exciting project?</p>
+        </div>
+        <div class="contact-panel">
+          <p>I would be happy to hear from you.</p>
+          <a class="email-link" href="mailto:t.tusche@hotmail.de">t.tusche@hotmail.de <span aria-hidden="true">↗</span></a>
+          <div class="contact-links">
+            <a href="https://github.com/thomastusche">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/thomas-heinemann-3a50291a3">LinkedIn <span aria-hidden="true">↗</span></a>
+            <span class="location-label">Leverkusen, Germany</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner page-width">
+        <span>© <span id="current-year">2026</span> Thomas Heinemann</span>
+        <span class="footer-note">Built with care <span aria-hidden="true">·</span> <a href="#home">Back to top ↑</a></span>
+      </div>
+    </footer>
+  </body>
+</html>
