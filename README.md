@@ -11,5 +11,5 @@
 
 <h3 align="left">Website</h3>
 <p align="left"> 
-  <a href="[https://aws.amazon.com](https://thomastusche.github.io/ThomasTusche/)" target="_blank" rel="noreferrer"> ThomasTusche.github.io </a>
+  <a href="https://thomastusche.github.io/ThomasTusche/" target="_blank" rel="noreferrer"> ThomasTusche.github.io </a>
 </p>
